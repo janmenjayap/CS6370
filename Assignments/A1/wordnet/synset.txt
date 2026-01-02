@@ -1,0 +1,30 @@
+Synsets for 'advance':
+- progress.n.03: a movement forward
+- improvement.n.01: a change for the better; progress in development
+- overture.n.03: a tentative suggestion designed to elicit the reactions of others
+- progress.n.02: the act of moving forward (as toward a goal)
+- advance.n.05: an amount paid before it is earned
+- advance.n.06: increase in price or value
+- advance.v.01: move forward, also in the metaphorical sense
+- advance.v.02: bring forward for consideration or acceptance
+- boost.v.04: increase or raise
+- promote.v.01: contribute to the progress or growth of
+- advance.v.05: cause to move forward
+- gain.v.05: obtain advantages, such as points, etc.
+- progress.v.01: develop in a positive way
+- advance.v.08: develop further
+- promote.v.02: give a promotion to or assign to a higher position
+- advance.v.10: pay in advance
+- advance.v.11: move forward
+- advance.v.12: rise in rate or price
+- advance.s.01: being ahead of time or need
+- advance.s.02: situated ahead or going before
+
+Synsets for 'progress':
+- advancement.n.03: gradual improvement or growth or development
+- progress.n.02: the act of moving forward (as toward a goal)
+- progress.n.03: a movement forward
+- progress.v.01: develop in a positive way
+- advance.v.01: move forward, also in the metaphorical sense
+- build_up.v.02: form or accumulate steadily
+

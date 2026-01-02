@@ -1,0 +1,31 @@
+The vocalbulary has been created successfully.
+It consists of 7095 # of types.
+
+Typos: [(Top-Candidate, overlapped bigrams)]
+'boundery': [('unbounded', 5), ('bounded', 5), ('boundary', 5), ('undetermined', 4), ('undertook', 4)]
+'transiant': [('transient', 6), ('transparent', 5), ('transmission', 5), ('transitional', 5), ('transition', 5)]
+'aerplain': [('interplanetary', 5), ('unexplained', 4), ('powerplants', 4), ('plain', 4), ('perplexing', 4)]
+
+Costs: [(deletion, 1), (insertion, 1), (substitution, 1)]
+Typos: [(Top-Candidate, equal-cost edit-distance measure)]
+'boundery': [('boundary', 1), ('bounded', 2), ('unbounded', 4), ('undertook', 6), ('undetermined', 9)]
+'transiant': [('transient', 1), ('transparent', 3), ('transition', 4), ('transitional', 5), ('transmission', 6)]
+'aerplain': [('plain', 3), ('perplexing', 4), ('unexplained', 5), ('powerplants', 6), ('interplanetary', 9)]
+
+Costs: [(deletion, 3), (insertion, 3), (substitution, 4)]
+Typos: [(Top-Candidate, nonequal-cost edit-distance measure)]
+'boundery': [('boundary', 4), ('bounded', 7), ('unbounded', 13), ('undertook', 19), ('undetermined', 28)]
+'transiant': [('transient', 4), ('transparent', 10), ('transition', 13), ('transitional', 17), ('transmission', 19)]
+'aerplain': [('plain', 9), ('perplexing', 14), ('unexplained', 17), ('powerplants', 19), ('interplanetary', 28)]
+
+Costs: [(deletion, 5), (insertion, 5), (substitution, 1)]
+Typos: [(Top-Candidate, nonequal-cost edit-distance measure)]
+'boundery': [('boundary', 1), ('bounded', 6), ('unbounded', 13), ('undertook', 13), ('undetermined', 26)]
+'transiant': [('transient', 1), ('transition', 8), ('transparent', 11), ('transitional', 17), ('transmission', 18)]
+'aerplain': [('perplexing', 12), ('plain', 15), ('unexplained', 17), ('powerplants', 18), ('interplanetary', 33)]
+
+Costs: [(deletion, 1), (insertion, 1), (substitution, 5)]
+Typos: [(Top-Candidate, nonequal-cost edit-distance measure)]
+'boundery': [('boundary', 2), ('bounded', 3), ('unbounded', 5), ('undertook', 7), ('undetermined', 10)]
+'transiant': [('transient', 2), ('transparent', 4), ('transition', 5), ('transmission', 7), ('transitional', 7)]
+'aerplain': [('plain', 3), ('perplexing', 6), ('unexplained', 7), ('powerplants', 7), ('interplanetary', 10)]
